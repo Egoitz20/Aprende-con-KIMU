@@ -674,21 +674,6 @@ ol {
   border-color: var(--border-strong);
 }
 
-.card-upcoming {
-  opacity: 0.56;
-  filter: grayscale(40%);
-  border-style: dashed;
-  border-color: var(--border-strong);
-  background: rgba(255, 255, 255, 0.55);
-  cursor: not-allowed;
-}
-
-.card-upcoming a {
-  pointer-events: none;
-  color: var(--text-muted);
-  text-decoration: none;
-}
-
 .card-mint {
   background: var(--kimu-mint-soft);
   border-color: #c8e8e3;
