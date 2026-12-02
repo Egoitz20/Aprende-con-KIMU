@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Contacta con KIMU en Bilbao, solicita tu primera entrevista informativa gratuita de 20 minutos o copia tu solicitud de información.">
+  <title>Contacto | KIMU — Aprender a tu manera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../estilos/estilos.css">
+  <script src="../js/all.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html" aria-label="KIMU Inicio">
+        <img class="brand-logo" src="../img/logo-kimu.png" alt="KIMU — Psicología y Educación Infantil">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false"
+        data-nav-toggle>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-menu" data-nav-menu>
+          <li><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li><a class="nav-link" href="sobre-nosotros.html">Sobre nosotros</a></li>
+          <li><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav-link" href="metodologia.html">Metodología</a></li>
+          <li><a class="nav-link" href="para-colegios.html">Para colegios</a></li>
+          <li><a class="nav-link" href="equipo.html">Equipo</a></li>
+          <li><a class="nav-link" href="tarifas.html">Tarifas</a></li>
+          <li><a class="nav-link is-active" href="contacto.html" aria-current="page">Contacto</a></li>
+          <li><a class="nav-link nav-cta" href="#solicitud">Solicita tu primera valoración</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Ruta de navegación">
+          <a href="../index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span>Contacto</span>
+        </nav>
+        <span class="eyebrow">Primera entrevista gratuita (20 minutos)</span>
+        <h1 class="page-hero-title">Estamos aquí para ayudarte.</h1>
+        <p class="page-hero-lead">
+          ¿Buscas una forma diferente de acompañar el aprendizaje de tu hijo? Ponte en contacto con nuestro equipo y te
+          informaremos sin compromiso.
+        </p>
+      </div>
+    </section>
+
+    <!-- Formulario demostrativo y datos de contacto -->
+    <section class="section" id="solicitud">
+      <div class="container">
+        <div class="contact-layout reveal">
+          <div class="card">
+            <h2 class="card-title">Solicita información</h2>
+            <p class="mb-2">
+              Completa los campos y pulsa <strong>Copiar solicitud</strong> para generar el mensaje listo para enviar a
+              nuestro correo electrónico.
+            </p>
+
+            <form data-copy-form novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="tutor-nombre">Nombre del padre, madre o tutor *</label>
+                  <input class="form-control" id="tutor-nombre" name="tutor-nombre" type="text"
+                    placeholder="Nombre y apellidos" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="tutor-correo">Correo electrónico *</label>
+                  <input class="form-control" id="tutor-correo" name="tutor-correo" type="email"
+                    placeholder="tu@correo.es" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="alumno-edad">Edad del alumno</label>
+                  <input class="form-control" id="alumno-edad" name="alumno-edad" type="number" min="4" max="20"
+                    placeholder="Entre 6 y 16 años">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="servicio-interes">Servicio que te interesa</label>
+                  <select class="form-control" id="servicio-interes" name="servicio-interes">
+                    <option value="primera-valoracion">Primera entrevista informativa gratuita (20 min)</option>
+                    <option value="kimu-aprende">KIMU Aprende — Refuerzo escolar personalizado (120 €/mes)</option>
+                    <option value="kimu-estudia">KIMU Estudia — Técnicas de estudio y autonomía (45 €/sesión)</option>
+                    <option value="kimu-confia">KIMU Confía — Acompañamiento psicológico educativo (50 €/sesión)
+                    </option>
+                    <option value="valoracion">Orientación y valoración psicopedagógica (Desde 90 €)</option>
+                    <option value="talleres">Formación y talleres para familias / colegios (Desde 150 €)</option>
+                    <option value="colegios">KIMU Colegios — Colaboración con centro educativo (Desde 450 €/mes)
+                    </option>
+                  </select>
+                </div>
+
+                <div class="form-group form-group-full">
+                  <label class="form-label" for="necesidad-mensaje">Cuéntanos qué necesitas</label>
+                  <textarea class="form-control" id="necesidad-mensaje" name="necesidad-mensaje"
+                    placeholder="Curso escolar, dificultades observadas, horarios preferidos o consulta para tu colegio..."></textarea>
+                </div>
+
+                <div class="form-group form-group-full">
+                  <button class="btn btn-primary" type="submit">
+                    Copiar solicitud
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-feedback" role="status" aria-live="polite" data-form-feedback></div>
+            </form>
+
+            <div class="copy-preview" data-copy-preview>
+              <strong>Vista previa de tu solicitud lista para pegar en el correo:</strong>
+              <pre data-copy-text></pre>
+            </div>
+          </div>
+
+          <aside>
+            <div class="card card-mint mb-2">
+              <span class="tag tag-mint mb-1">KIMU – Aprender a tu manera</span>
+              <h3 class="card-title">Datos de contacto y horario</h3>
+              <div class="contact-info-list mt-1">
+                <div class="contact-info-item">
+                  <div class="card-icon mb-0" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <strong>Ubicación</strong>
+                    <span>Calle ficticia Iparragirre 18, Bilbao, Bizkaia</span>
+                  </div>
+                </div>
+
+                <div class="contact-info-item">
+                  <div class="card-icon card-icon-blue mb-0" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                      </path>
+                    </svg>
+                  </div>
+                  <div>
+                    <strong>Teléfono</strong>
+                    <span>944 000 321</span>
+                  </div>
+                </div>
+
+                <div class="contact-info-item">
+                  <div class="card-icon card-icon-peach mb-0" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <strong>Correo electrónico</strong>
+                    <span>info@kimuaprende.es</span>
+                  </div>
+                </div>
+
+                <div class="contact-info-item">
+                  <div class="card-icon card-icon-pink mb-0" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <strong>Horario de atención</strong>
+                    <span>Lunes a viernes: 16:00–20:00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <span class="tag tag-pink mb-1">Redes sociales</span>
+              <h3 class="card-title">Sigue a nuestra comunidad</h3>
+              <ul class="checklist">
+                <li><strong>Instagram (@kimu.aprende):</strong> consejos para familias, actividades y recursos
+                  educativos.</li>
+                <li><strong>TikTok (@kimuaprende):</strong> vídeos breves sobre técnicas de estudio y motivación.</li>
+                <li><strong>LinkedIn (KIMU Educación):</strong> comunicación con colegios, profesionales y entidades.
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">KIMU</div>
+          <p class="footer-motto">Porque aprender no es igual para todos.</p>
+          <p>Centro de acompañamiento psicopedagógico y refuerzo escolar adaptado a las necesidades individuales de
+            niños y adolescentes (6–16 años).</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Mapa de la web</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pages/sobre-nosotros.html">Sobre nosotros</a></li>
+            <li><a href="pages/servicios.html">Servicios y programas</a></li>
+            <li><a href="pages/metodologia.html">Metodología KIMU</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Colaboración y equipo</h3>
+          <ul class="footer-links">
+            <li><a href="pages/para-colegios.html">Para colegios</a></li>
+            <li><a href="pages/equipo.html">Nuestro equipo</a></li>
+            <li><a href="pages/tarifas.html">Tarifas y preguntas</a></li>
+            <li><a href="pages/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contacto</h3>
+          <p>Calle Iparragirre 18, Bilbao, Bizkaia</p>
+          <p>Tel.: 944 000 321 · info@kimuaprende.es</p>
+          <p>16:00–20:00</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>KIMU — Aprender a tu manera · Simulación educativa</span>
+        <span>Instagram @kimu.aprende · TikTok @kimuaprende · LinkedIn KIMU Educación</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <button class="back-to-top" type="button" aria-label="Volver arriba" data-back-to-top>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+      stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+</body>
+
+</html>
