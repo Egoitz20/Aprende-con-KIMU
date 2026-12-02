@@ -559,10 +559,13 @@ ol {
 .mini-mascot-blue { background: var(--kimu-blue-soft); }
 .mini-mascot-pink { background: var(--kimu-pink-soft); }
 
-.mini-mascot svg {
+.mini-mascot svg,
+.mini-mascot img {
+  display: block;
   width: 68px;
   height: 68px;
   margin: 0 auto 0.55rem;
+  object-fit: contain;
 }
 
 .mini-mascot strong {
@@ -845,9 +848,11 @@ ol {
   margin-bottom: 1.2rem;
 }
 
-.mascot-illustration svg {
+.mascot-illustration svg,
+.mascot-illustration img {
   width: 96px;
   height: 96px;
+  object-fit: contain;
 }
 
 .mascot-bg-mint { background: var(--kimu-mint-soft); }
