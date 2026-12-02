@@ -677,6 +677,32 @@ ol {
   border-color: var(--border-strong);
 }
 
+.card-upcoming,
+.card-peach.card-upcoming {
+  opacity: 0.72;
+  filter: grayscale(55%);
+  border-style: dashed;
+  border-color: #b5afa3;
+  background: #e4e0d7;
+  cursor: not-allowed;
+}
+
+.card-upcoming .service-price {
+  color: var(--text-secondary);
+}
+
+.card-upcoming a {
+  cursor: pointer;
+  color: var(--kimu-mint-darker);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.tag-upcoming {
+  background: #cbc5b9;
+  color: #46433c;
+}
+
 .card-mint {
   background: var(--kimu-mint-soft);
   border-color: #c8e8e3;
@@ -960,9 +986,12 @@ ol {
   box-shadow: var(--shadow-sm);
 }
 
-.program-avatar svg {
+.program-avatar svg,
+.program-avatar img {
+  display: block;
   width: 52px;
   height: 52px;
+  object-fit: contain;
 }
 
 /* ---------- Fases de Metodología ---------- */
@@ -1005,6 +1034,13 @@ ol {
   font-family: var(--font-display);
   font-size: 1.4rem;
   font-weight: 700;
+  overflow: hidden;
+}
+
+.avatar-circle svg {
+  width: 48px;
+  height: 48px;
+  display: block;
 }
 
 .avatar-mint { background: var(--kimu-mint); color: var(--kimu-mint-darker); }
