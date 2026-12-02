@@ -189,7 +189,7 @@
     var prices = {
       aprende: { price: 120, unit: '€/mes', label: 'KIMU Aprende (refuerzo escolar en grupo)', monthly: true },
       estudia: { price: 45, unit: '€/sesión', label: 'KIMU Estudia (técnicas de estudio individual)', monthly: false },
-      confia: { price: 50, unit: '€/sesión', label: 'KIMU Confía (acompañamiento psicológico)', monthly: false },
+      confia: { price: 65, unit: '€/sesión', label: 'KIMU Confía (acompañamiento psicológico)', monthly: false },
       valoracion: { price: 90, unit: '€', label: 'Valoración psicopedagógica inicial', monthly: false }
     };
 
